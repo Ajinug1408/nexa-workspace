@@ -1,0 +1,186 @@
+
+/* ==============================
+   NEXA - RESPONSIVE STYLES
+================================ */
+
+/* Laptop kecil */
+@media (max-width: 1200px) {
+    .dashboard-content {
+        padding: 30px 25px;
+    }
+
+    .topbar {
+        padding: 0 25px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: -270px;
+        bottom: 0;
+        z-index: 1000;
+        width: 250px;
+        transition: left 0.3s ease;
+        box-shadow: 10px 0 30px #00000030;
+    }
+
+    .sidebar.show {
+        left: 0;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin-right: 15px;
+    }
+
+    .topbar {
+        justify-content: flex-start;
+    }
+
+    .breadcrumb {
+        flex: 1;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .productivity-panel {
+        min-height: 300px;
+    }
+}
+
+/* HP */
+@media (max-width: 600px) {
+    .topbar {
+        height: 65px;
+        padding: 0 17px;
+    }
+
+    .dashboard-content {
+        padding: 27px 16px;
+    }
+
+    .welcome-section {
+        align-items: flex-start;
+        flex-direction: column;
+        margin-bottom: 25px;
+    }
+
+    .welcome-section h1 {
+        font-size: 24px;
+    }
+
+    .welcome-subtitle {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    .primary-button {
+        width: 100%;
+        justify-content: center;
+        padding: 13px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .stat-card {
+        padding: 14px;
+    }
+
+    .stat-top {
+        font-size: 10px;
+        gap: 5px;
+    }
+
+    .stat-icon {
+        width: 29px;
+        height: 29px;
+        font-size: 12px;
+    }
+
+    .stat-card h2 {
+        font-size: 23px;
+    }
+
+    .stat-card > p {
+        font-size: 9px;
+    }
+
+    .dashboard-grid {
+        gap: 13px;
+    }
+
+    .panel {
+        padding: 16px;
+    }
+
+    .task-priority {
+        font-size: 8px;
+        padding: 4px 6px;
+    }
+
+    .productivity-legend {
+        gap: 12px;
+        font-size: 9px;
+    }
+
+    .activity-chart {
+        height: 160px;
+    }
+
+    .focus-decoration {
+        width: 48px;
+        height: 48px;
+        min-width: 48px;
+        font-size: 21px;
+    }
+
+    .focus-content h3 {
+        font-size: 16px;
+    }
+
+    .breadcrumb {
+        font-size: 10px;
+        gap: 7px;
+    }
+
+    .topbar-actions {
+        gap: 7px;
+    }
+
+    .icon-button {
+        width: 33px;
+        height: 33px;
+    }
+}
+
+/* HP sangat kecil */
+@media (max-width: 380px) {
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome-section h1 {
+        font-size: 21px;
+    }
+
+    .productivity-legend {
+        flex-direction: column;
+        align-items: center;
+    }
+}
